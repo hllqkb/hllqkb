@@ -3,10 +3,10 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/terrain-dark.svg">
-    <img src="assets/terrain.svg" width="100%" alt="今日地形 2026-11-28">
+    <img src="assets/terrain.svg" width="100%" alt="今日地形 2026-11-29">
   </picture>
 </p>
-<p align="center"><sub>今日地形 · 2026-11-28 · 青峦 · 以日期为种子，每天早上重画一次 &nbsp;·&nbsp; 「是无猫邪，是不会蓄猫也。」 乐钧</sub></p>
+<p align="center"><sub>今日地形 · 2026-11-29 · 青峦 · 以日期为种子，每天早上重画一次 &nbsp;·&nbsp; 「不知何处吹芦管，一夜征人尽望乡。」 李益</sub></p>
 <!-- DAILY:END -->
 
 
