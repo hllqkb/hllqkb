@@ -3,10 +3,10 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/terrain-dark.svg">
-    <img src="assets/terrain.svg" width="100%" alt="今日地形 2026-11-30">
+    <img src="assets/terrain.svg" width="100%" alt="今日地形 2026-12-02">
   </picture>
 </p>
-<p align="center"><sub>今日地形 · 2026-11-30 · 秋原 · 以日期为种子，每天早上重画一次 &nbsp;·&nbsp; 「只解沙场为国死，何须马革裹尸还。」 徐锡麟</sub></p>
+<p align="center"><sub>今日地形 · 2026-12-02 · 海岛 · 以日期为种子，每天早上重画一次 &nbsp;·&nbsp; 「明年岂无年，心事恐蹉跎。」 苏轼</sub></p>
 <!-- DAILY:END -->
 
 
