@@ -3,10 +3,10 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/terrain-dark.svg">
-    <img src="assets/terrain.svg" width="100%" alt="今日地形 2026-12-05">
+    <img src="assets/terrain.svg" width="100%" alt="今日地形 2026-12-06">
   </picture>
 </p>
-<p align="center"><sub>今日地形 · 2026-12-05 · 青峦 · 以日期为种子，每天早上重画一次 &nbsp;·&nbsp; 「梅定妒，菊应羞。画阑开处冠中秋。」 李清照</sub></p>
+<p align="center"><sub>今日地形 · 2026-12-06 · 青峦 · 以日期为种子，每天早上重画一次 &nbsp;·&nbsp; 「老母与子别，呼天野草间。」 李白</sub></p>
 <!-- DAILY:END -->
 
 
