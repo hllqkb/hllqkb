@@ -3,10 +3,10 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/terrain-dark.svg">
-    <img src="assets/terrain.svg" width="100%" alt="今日地形 2026-12-08">
+    <img src="assets/terrain.svg" width="100%" alt="今日地形 2026-12-09">
   </picture>
 </p>
-<p align="center"><sub>今日地形 · 2026-12-08 · 青峦 · 以日期为种子，每天早上重画一次 &nbsp;·&nbsp; 「西山白雪三城戍，南浦清江万里桥。」 杜甫</sub></p>
+<p align="center"><sub>今日地形 · 2026-12-09 · 晨雾 · 以日期为种子，每天早上重画一次 &nbsp;·&nbsp; 「二秋叶神媛，七夕望仙妃。」 任希古</sub></p>
 <!-- DAILY:END -->
 
 
