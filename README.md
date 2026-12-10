@@ -3,10 +3,10 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/terrain-dark.svg">
-    <img src="assets/terrain.svg" width="100%" alt="今日地形 2026-12-09">
+    <img src="assets/terrain.svg" width="100%" alt="今日地形 2026-12-10">
   </picture>
 </p>
-<p align="center"><sub>今日地形 · 2026-12-09 · 晨雾 · 以日期为种子，每天早上重画一次 &nbsp;·&nbsp; 「二秋叶神媛，七夕望仙妃。」 任希古</sub></p>
+<p align="center"><sub>今日地形 · 2026-12-10 · 海岛 · 以日期为种子，每天早上重画一次 &nbsp;·&nbsp; 「绿树村边合，青山郭外斜。」 孟浩然</sub></p>
 <!-- DAILY:END -->
 
 
