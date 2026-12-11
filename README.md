@@ -21,6 +21,34 @@
 - 写公众号「hllqkb」，记 AI 写代码、搜索排序评估这些事里的实际做法。
 - 每天用 Claude Code 写代码，边用边记，整理成博客里的几篇使用指南。
 
+### 和谁一起干活
+
+<table>
+<tr>
+<td width="190" align="center" valign="bottom">
+<img src="assets/xiaolu.png" width="170" alt="小鹭：银白短发、红发夹、奶白卫衣，一手比耶一手端咖啡"><br>
+<sub>小鹭</sub>
+</td>
+<td valign="top">
+
+**小鹭**是我的看板娘，住在终端右下角，状态栏里也有一个她，上下文快满了会喊「脑子快装满了」，凌晨还在写就提醒我该睡了。
+
+真正陪我写代码的是这几位，按十二月到目前的 token 占比：
+
+| 搭档 | 模型 | 占比 |
+|---|---|---|
+| Claude Code | Opus 5.5 | 62% |
+| Claude Code | Fable 5.2 | 19% |
+| Codex | GPT-6.2 astra | 10% |
+| Claude Code | Opus 5 | 6% |
+| 其他 | Sonnet、Haiku 等 | 3% |
+
+日常是 Claude Code 主写，改动大的交给 Codex 写，方案和 PR 再让 Codex 审一遍。
+
+</td>
+</tr>
+</table>
+
 ### 新近文章
 
 <!-- BLOG-POST-LIST:START -->
