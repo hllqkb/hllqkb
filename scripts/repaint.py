@@ -18,7 +18,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 ASSETS = ROOT / "assets"
-README = ROOT / "README.md"
+# 英文主页 README.md，中文版 README.zh-CN.md，两份的当日信息块一起刷新
+READMES = {"en": ROOT / "README.md", "zh": ROOT / "README.zh-CN.md"}
 
 POEM_API = "https://v1.jinrishici.com/all.json"
 
@@ -41,6 +42,7 @@ FALLBACK_POEMS = [
 @dataclass(frozen=True)
 class Palette:
     name: str
+    name_en: str
     sky_top: str
     sky_bottom: str
     water: str
@@ -49,17 +51,17 @@ class Palette:
 
 
 DAY_PALETTES = [
-    Palette("晨雾", "#dbe8f2", "#f6efe4", "#8fb8cf", ("#c9d6a3", "#9fbf86", "#6f9a6b", "#5b7a63", "#eef1f0"), "#e8735a"),
-    Palette("秋原", "#f3e2c7", "#fbf3e6", "#7fa9b8", ("#e2c58f", "#d39b5f", "#b8704a", "#8a5a46", "#f4ece2"), "#c8443b"),
-    Palette("青峦", "#d6ece6", "#f2f7f2", "#6fb0b0", ("#b9dbb0", "#83bf95", "#4f957d", "#3d6e66", "#e6f0ec"), "#e09a3e"),
-    Palette("海岛", "#cfe4f5", "#eef6fb", "#5d9fd0", ("#efe1b5", "#a8cf8e", "#6faf72", "#4f7f68", "#f2f5f7"), "#f08a4b"),
+    Palette("晨雾", "Morning Mist", "#dbe8f2", "#f6efe4", "#8fb8cf", ("#c9d6a3", "#9fbf86", "#6f9a6b", "#5b7a63", "#eef1f0"), "#e8735a"),
+    Palette("秋原", "Autumn Plain", "#f3e2c7", "#fbf3e6", "#7fa9b8", ("#e2c58f", "#d39b5f", "#b8704a", "#8a5a46", "#f4ece2"), "#c8443b"),
+    Palette("青峦", "Green Ridges", "#d6ece6", "#f2f7f2", "#6fb0b0", ("#b9dbb0", "#83bf95", "#4f957d", "#3d6e66", "#e6f0ec"), "#e09a3e"),
+    Palette("海岛", "Island", "#cfe4f5", "#eef6fb", "#5d9fd0", ("#efe1b5", "#a8cf8e", "#6faf72", "#4f7f68", "#f2f5f7"), "#f08a4b"),
 ]
 
 NIGHT_PALETTES = [
-    Palette("夜雾", "#0d1420", "#1b2636", "#1f3a52", ("#2c4038", "#36513f", "#406249", "#4d6b5c", "#a9b7c2"), "#f1e7c4"),
-    Palette("秋夜", "#140f14", "#2a1f24", "#22384a", ("#4a3a2a", "#5e4430", "#6e4a36", "#5a4040", "#c9bdb2"), "#f3d9a4"),
-    Palette("青夜", "#0b1716", "#16292a", "#1d4446", ("#264136", "#2d5545", "#336650", "#2f5450", "#a6c2bb"), "#e9e4c8"),
-    Palette("海夜", "#0a1424", "#14233a", "#1c4266", ("#4d4733", "#3a5a3e", "#3b6448", "#33524a", "#b3c1cc"), "#f5e6b8"),
+    Palette("夜雾", "Night Mist", "#0d1420", "#1b2636", "#1f3a52", ("#2c4038", "#36513f", "#406249", "#4d6b5c", "#a9b7c2"), "#f1e7c4"),
+    Palette("秋夜", "Autumn Night", "#140f14", "#2a1f24", "#22384a", ("#4a3a2a", "#5e4430", "#6e4a36", "#5a4040", "#c9bdb2"), "#f3d9a4"),
+    Palette("青夜", "Green Night", "#0b1716", "#16292a", "#1d4446", ("#264136", "#2d5545", "#336650", "#2f5450", "#a6c2bb"), "#e9e4c8"),
+    Palette("海夜", "Island Night", "#0a1424", "#14233a", "#1c4266", ("#4d4733", "#3a5a3e", "#3b6448", "#33524a", "#b3c1cc"), "#f5e6b8"),
 ]
 
 
@@ -202,29 +204,38 @@ def poem_of_day(rng: random.Random) -> tuple[str, str]:
     return rng.choice(FALLBACK_POEMS)
 
 
-def daily_block(date: str, palette_name: str, poem: tuple[str, str]) -> str:
+def daily_block(date: str, palette: Palette, poem: tuple[str, str], lang: str) -> str:
+    """lang 为 en 时出英文说明，诗句两种语言都保留原文。"""
+    verse = f"「{escape(poem[0])}」 {escape(poem[1])}"
+    if lang == "en":
+        note = "<!-- This block is rewritten every morning by .github/workflows/daily.yml; manual edits will be overwritten -->"
+        alt = f"Today's terrain {date}"
+        caption = f"Today's terrain · {date} · {palette.name_en} · seeded by the date, repainted every morning"
+    else:
+        note = "<!-- 这一块由 .github/workflows/daily.yml 每天早上自动重写，手改会被覆盖 -->"
+        alt = f"今日地形 {date}"
+        caption = f"今日地形 · {date} · {palette.name} · 以日期为种子，每天早上重画一次"
     lines = [
         START,
-        "<!-- 这一块由 .github/workflows/daily.yml 每天早上自动重写，手改会被覆盖 -->",
+        note,
         '<p align="center">',
         "  <picture>",
         '    <source media="(prefers-color-scheme: dark)" srcset="assets/terrain-dark.svg">',
-        f'    <img src="assets/terrain.svg" width="100%" alt="今日地形 {date}">',
+        f'    <img src="assets/terrain.svg" width="100%" alt="{alt}">',
         "  </picture>",
         "</p>",
-        f'<p align="center"><sub>今日地形 · {date} · {palette_name} · 以日期为种子，每天早上重画一次'
-        f" &nbsp;·&nbsp; 「{escape(poem[0])}」 {escape(poem[1])}</sub></p>",
+        f'<p align="center"><sub>{caption} &nbsp;·&nbsp; {verse}</sub></p>',
+        END,
     ]
-    lines.append(END)
     return "\n".join(lines)
 
 
-def update_readme(block: str) -> None:
-    text = README.read_text(encoding="utf-8")
+def update_readme(path: Path, block: str) -> None:
+    text = path.read_text(encoding="utf-8")
     pattern = re.compile(re.escape(START) + r".*?" + re.escape(END), re.S)
     if not pattern.search(text):
-        raise SystemExit(f"README 里找不到 {START} … {END} 标记")
-    README.write_text(pattern.sub(lambda _: block, text, count=1), encoding="utf-8")
+        raise SystemExit(f"{path.name} 里找不到 {START} … {END} 标记")
+    path.write_text(pattern.sub(lambda _: block, text, count=1), encoding="utf-8")
 
 
 def main() -> None:
@@ -241,8 +252,9 @@ def main() -> None:
     (ASSETS / "terrain.svg").write_text(render(field, DAY_PALETTES[idx], sun, night=False), encoding="utf-8")
     (ASSETS / "terrain-dark.svg").write_text(render(field, NIGHT_PALETTES[idx], sun, night=True), encoding="utf-8")
 
-    block = daily_block(date, DAY_PALETTES[idx].name, poem_of_day(rng))
-    update_readme(block)
+    poem = poem_of_day(rng)
+    for lang, path in READMES.items():
+        update_readme(path, daily_block(date, DAY_PALETTES[idx], poem, lang))
     print(f"repainted {date} ({DAY_PALETTES[idx].name})")
 
 

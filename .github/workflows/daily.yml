@@ -40,6 +40,7 @@ jobs:
           path: |
             assets/
             README.md
+            README.zh-CN.md
 
       - name: Commit if anything changed
         if: github.event_name != 'pull_request'
@@ -47,7 +48,7 @@ jobs:
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A assets README.md
+          git add -A assets README.md README.zh-CN.md
           if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
           git commit -m "chore: repaint $(TZ=Asia/Shanghai date +%F)"
           git push
