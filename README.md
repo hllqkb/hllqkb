@@ -6,7 +6,7 @@
     <img src="assets/terrain.svg" width="100%" alt="Today's terrain 2026-12-13">
   </picture>
 </p>
-<p align="center"><sub>Today's terrain · 2026-12-13 · Autumn Plain · seeded by the date, repainted every morning &nbsp;·&nbsp; 「山重水复疑无路，柳暗花明又一村。」 陆游</sub></p>
+<p align="center"><sub>Today's terrain · 2026-12-13 · Autumn Plain · seeded by the date, repainted every morning &nbsp;·&nbsp; 「满衣血泪与尘埃，乱后还乡亦可哀。」 高启</sub></p>
 <!-- DAILY:END -->
 
 

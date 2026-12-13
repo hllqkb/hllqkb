@@ -6,7 +6,7 @@
     <img src="assets/terrain.svg" width="100%" alt="今日地形 2026-12-13">
   </picture>
 </p>
-<p align="center"><sub>今日地形 · 2026-12-13 · 秋原 · 以日期为种子，每天早上重画一次 &nbsp;·&nbsp; 「山重水复疑无路，柳暗花明又一村。」 陆游</sub></p>
+<p align="center"><sub>今日地形 · 2026-12-13 · 秋原 · 以日期为种子，每天早上重画一次 &nbsp;·&nbsp; 「满衣血泪与尘埃，乱后还乡亦可哀。」 高启</sub></p>
 <!-- DAILY:END -->
 
 
