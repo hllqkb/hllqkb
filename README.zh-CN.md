@@ -3,10 +3,10 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/terrain-dark.svg">
-    <img src="assets/terrain.svg" width="100%" alt="今日地形 2026-12-12">
+    <img src="assets/terrain.svg" width="100%" alt="今日地形 2026-12-13">
   </picture>
 </p>
-<p align="center"><sub>今日地形 · 2026-12-12 · 晨雾 · 以日期为种子，每天早上重画一次 &nbsp;·&nbsp; 「佳辰强饮食犹寒，隐几萧条戴鹖冠。」 杜甫</sub></p>
+<p align="center"><sub>今日地形 · 2026-12-13 · 秋原 · 以日期为种子，每天早上重画一次 &nbsp;·&nbsp; 「山重水复疑无路，柳暗花明又一村。」 陆游</sub></p>
 <!-- DAILY:END -->
 
 
