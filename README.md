@@ -11,16 +11,34 @@
 
 
 <h3 align="center">hllqkb</h3>
-<p align="center"><sub>I write backend code, and I write words</sub></p>
+<p align="center"><sub>Ranking algorithms by trade, going deep on AI Infra</sub></p>
 <p align="center"><sub>English · <a href="https://github.com/hllqkb/hllqkb/blob/main/README.zh-CN.md">简体中文</a></sub></p>
 
-Software engineering student and backend developer. For the past two years I have mostly been learning to build LLM applications: RAG question answering, AI agents, knowledge graphs, and [Claudio](https://github.com/hllqkb/Claudio), an AI music radio where Claude curates the playlist and TTS hosts the show. Everything I trip over and everything I read ends up on my [blog](https://hllqkb-blog.pages.dev) (in Chinese).
+I have shipped a search ranking model to production, built RAG and agent applications, and had code merged into open-source projects with 110k+ stars combined. Now I'm going all in on one thing: making models run well on GPU clusters, a.k.a. AI Infra. I learn in public: notes on my [AI Infra learning log](https://ohtune.com/notes/), videos on [Bilibili](https://space.bilibili.com/227561303) (both in Chinese).
+
+### AI Infra I'm digging into
+
+| | Topic | Status |
+|---|---|---|
+| `sched` | kube-scheduler framework: filtering, scoring, extension points | notes written |
+| `gpu` | GPUs in Kubernetes: device plugins, DRA, MIG / MPS sharing | notes written |
+| `queue` | Gang scheduling and job queueing with Volcano and Kueue | notes written |
+| `scale` | Autoscaling with HPA and KEDA, cold starts for inference services | notes written |
+| `infer` | Continuous batching, PagedAttention, prefill/decode disaggregation | notes written |
+| `go` | Go | learning |
+| `k8s` | A kind cluster and my first Operator | next |
+
+85 notes so far: 17 topic deep dives, 20 open-source codebase reads and a roadmap, sourced only from official docs, papers and source code. [Learning log](https://ohtune.com/notes/) · [Roadmap](https://ohtune.com/notes/roadmap)
+
+### Merged upstream
+
+[CLI-Anything](https://github.com/HKUDS/CLI-Anything/pull/267) <sub>73k★</sub> · [QwenPaw](https://github.com/agentscope-ai/QwenPaw/pull/4005) <sub>38k★</sub> · [KouriChat](https://github.com/KouriChat/KouriChat/pulls?q=is%3Apr+author%3Ahllqkb+is%3Amerged) <sub>3.3k★, 3 PRs</sub> · [routatic/proxy](https://github.com/routatic/proxy/pull/111) <sub>1k★</sub>
 
 ### What I'm working on
 
-- Rebuilding my blog: I write in Notion, NotionNext renders it, and Cloudflare Pages serves it, so a post written on my phone goes live a few minutes later. The theme is called reading, with paper tones, ink-black text and the LXGW WenKai typeface, so it reads like a book.
-- Writing the WeChat official account "hllqkb" about what actually works in AI-assisted coding and in evaluating search ranking.
-- Coding with Claude Code every day and turning my notes into a set of usage guides on the blog.
+- The [AI Infra learning log](https://ohtune.com/notes/): a roadmap, a glossary, breakdowns of real job postings, and the notes behind them.
+- Videos on [Bilibili](https://space.bilibili.com/227561303) about how frontend, backend and agent developers can move with the AI era, with AI Infra as the deep track.
+- Coding with Claude Code every day and writing up what works on my [blog](https://hllqkb-blog.pages.dev).
 
 ### Who I work with
 
@@ -67,11 +85,12 @@ Day to day, Claude Code writes most of the code, big changes go to Codex, and Co
 
 | | |
 |---|---|
-| Languages | Python, Go, Java, TypeScript, C / C++ |
-| AI | PyTorch, Hugging Face, LangChain, RAG, Neo4j |
-| Backend | FastAPI, Spring, PostgreSQL, MySQL, Redis |
+| AI Infra | Kubernetes, Volcano, Kueue, KEDA, vLLM, Ascend NPU |
+| Algorithms | Learning to Rank, LightGBM, PyTorch, Hugging Face, LoRA |
+| LLM apps | RAG, agents, LangChain, Neo4j |
+| Backend | Python, Go, Java, FastAPI, Spring, PostgreSQL, Redis |
 | Tools | Docker, Git, Linux, Claude Code |
 
 ### Find me
 
-[Blog](https://hllqkb-blog.pages.dev) · [CSDN](https://blog.csdn.net/hllqkb) · [Bilibili](https://space.bilibili.com/3537115075840154) · WeChat official account "hllqkb" · [Old blog hllqk.cn](https://www.hllqk.cn) · [Email](mailto:hllqk@qq.com)
+[Website](https://ohtune.com) · [Bilibili](https://space.bilibili.com/227561303) · [Xiaohongshu](https://www.xiaohongshu.com/user/profile/6797705c000000000e0123a4) · [Blog](https://hllqkb-blog.pages.dev) · [CSDN](https://blog.csdn.net/hllqkb) · WeChat official account "hllqkb" · [Old blog hllqk.cn](https://www.hllqk.cn) · [Email](mailto:hllqk@qq.com)
