@@ -3,10 +3,10 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/terrain-dark.svg">
-    <img src="assets/terrain.svg" width="100%" alt="今日地形 2026-12-13">
+    <img src="assets/terrain.svg" width="100%" alt="今日地形 2026-12-14">
   </picture>
 </p>
-<p align="center"><sub>今日地形 · 2026-12-13 · 秋原 · 以日期为种子，每天早上重画一次 &nbsp;·&nbsp; 「满衣血泪与尘埃，乱后还乡亦可哀。」 高启</sub></p>
+<p align="center"><sub>今日地形 · 2026-12-14 · 青峦 · 以日期为种子，每天早上重画一次 &nbsp;·&nbsp; 「初惊河汉落，半洒云天里。」 李白</sub></p>
 <!-- DAILY:END -->
 
 
