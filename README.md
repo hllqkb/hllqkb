@@ -3,10 +3,10 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/terrain-dark.svg">
-    <img src="assets/terrain.svg" width="100%" alt="Today's terrain 2026-12-14">
+    <img src="assets/terrain.svg" width="100%" alt="Today's terrain 2026-12-16">
   </picture>
 </p>
-<p align="center"><sub>Today's terrain · 2026-12-14 · Green Ridges · seeded by the date, repainted every morning &nbsp;·&nbsp; 「初惊河汉落，半洒云天里。」 李白</sub></p>
+<p align="center"><sub>Today's terrain · 2026-12-16 · Morning Mist · seeded by the date, repainted every morning &nbsp;·&nbsp; 「竹里缲丝挑网车，青蝉独噪日光斜。」 李贺</sub></p>
 <!-- DAILY:END -->
 
 
