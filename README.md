@@ -6,7 +6,7 @@
     <img src="assets/terrain.svg" width="100%" alt="Today's terrain 2026-12-16">
   </picture>
 </p>
-<p align="center"><sub>Today's terrain · 2026-12-16 · Morning Mist · seeded by the date, repainted every morning &nbsp;·&nbsp; 「竹里缲丝挑网车，青蝉独噪日光斜。」 李贺</sub></p>
+<p align="center"><sub>Today's terrain · 2026-12-16 · Morning Mist · seeded by the date, repainted every morning &nbsp;·&nbsp; 「无由持一碗，寄与爱茶人。」 白居易</sub></p>
 <!-- DAILY:END -->
 
 

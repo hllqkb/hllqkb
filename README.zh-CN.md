@@ -6,7 +6,7 @@
     <img src="assets/terrain.svg" width="100%" alt="今日地形 2026-12-16">
   </picture>
 </p>
-<p align="center"><sub>今日地形 · 2026-12-16 · 晨雾 · 以日期为种子，每天早上重画一次 &nbsp;·&nbsp; 「竹里缲丝挑网车，青蝉独噪日光斜。」 李贺</sub></p>
+<p align="center"><sub>今日地形 · 2026-12-16 · 晨雾 · 以日期为种子，每天早上重画一次 &nbsp;·&nbsp; 「无由持一碗，寄与爱茶人。」 白居易</sub></p>
 <!-- DAILY:END -->
 
 
