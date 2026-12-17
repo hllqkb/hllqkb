@@ -3,10 +3,10 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/terrain-dark.svg">
-    <img src="assets/terrain.svg" width="100%" alt="Today's terrain 2026-12-16">
+    <img src="assets/terrain.svg" width="100%" alt="Today's terrain 2026-12-17">
   </picture>
 </p>
-<p align="center"><sub>Today's terrain · 2026-12-16 · Morning Mist · seeded by the date, repainted every morning &nbsp;·&nbsp; 「无由持一碗，寄与爱茶人。」 白居易</sub></p>
+<p align="center"><sub>Today's terrain · 2026-12-17 · Autumn Plain · seeded by the date, repainted every morning &nbsp;·&nbsp; 「记取西湖西畔，正暮山好处，空翠烟霏。」 苏轼</sub></p>
 <!-- DAILY:END -->
 
 
