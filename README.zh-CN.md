@@ -3,10 +3,10 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/terrain-dark.svg">
-    <img src="assets/terrain.svg" width="100%" alt="今日地形 2026-12-17">
+    <img src="assets/terrain.svg" width="100%" alt="今日地形 2026-12-18">
   </picture>
 </p>
-<p align="center"><sub>今日地形 · 2026-12-17 · 秋原 · 以日期为种子，每天早上重画一次 &nbsp;·&nbsp; 「记取西湖西畔，正暮山好处，空翠烟霏。」 苏轼</sub></p>
+<p align="center"><sub>今日地形 · 2026-12-18 · 青峦 · 以日期为种子，每天早上重画一次 &nbsp;·&nbsp; 「红深绿暗径相交，抱暖含芳披紫袍。」 温庭筠</sub></p>
 <!-- DAILY:END -->
 
 
