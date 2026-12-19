@@ -3,10 +3,10 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/terrain-dark.svg">
-    <img src="assets/terrain.svg" width="100%" alt="Today's terrain 2026-12-18">
+    <img src="assets/terrain.svg" width="100%" alt="Today's terrain 2026-12-19">
   </picture>
 </p>
-<p align="center"><sub>Today's terrain · 2026-12-18 · Green Ridges · seeded by the date, repainted every morning &nbsp;·&nbsp; 「红深绿暗径相交，抱暖含芳披紫袍。」 温庭筠</sub></p>
+<p align="center"><sub>Today's terrain · 2026-12-19 · Morning Mist · seeded by the date, repainted every morning &nbsp;·&nbsp; 「长风破浪会有时，直挂云帆济沧海。」 李白</sub></p>
 <!-- DAILY:END -->
 
 
