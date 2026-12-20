@@ -3,10 +3,10 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/terrain-dark.svg">
-    <img src="assets/terrain.svg" width="100%" alt="Today's terrain 2026-12-19">
+    <img src="assets/terrain.svg" width="100%" alt="Today's terrain 2026-12-20">
   </picture>
 </p>
-<p align="center"><sub>Today's terrain · 2026-12-19 · Morning Mist · seeded by the date, repainted every morning &nbsp;·&nbsp; 「长风破浪会有时，直挂云帆济沧海。」 李白</sub></p>
+<p align="center"><sub>Today's terrain · 2026-12-20 · Morning Mist · seeded by the date, repainted every morning &nbsp;·&nbsp; 「天门中断楚江开，碧水东流至此回。」 李白</sub></p>
 <!-- DAILY:END -->
 
 

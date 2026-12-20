@@ -3,10 +3,10 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/terrain-dark.svg">
-    <img src="assets/terrain.svg" width="100%" alt="今日地形 2026-12-19">
+    <img src="assets/terrain.svg" width="100%" alt="今日地形 2026-12-20">
   </picture>
 </p>
-<p align="center"><sub>今日地形 · 2026-12-19 · 晨雾 · 以日期为种子，每天早上重画一次 &nbsp;·&nbsp; 「长风破浪会有时，直挂云帆济沧海。」 李白</sub></p>
+<p align="center"><sub>今日地形 · 2026-12-20 · 晨雾 · 以日期为种子，每天早上重画一次 &nbsp;·&nbsp; 「天门中断楚江开，碧水东流至此回。」 李白</sub></p>
 <!-- DAILY:END -->
 
 
