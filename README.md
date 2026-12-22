@@ -3,10 +3,10 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/terrain-dark.svg">
-    <img src="assets/terrain.svg" width="100%" alt="Today's terrain 2026-12-21">
+    <img src="assets/terrain.svg" width="100%" alt="Today's terrain 2026-12-22">
   </picture>
 </p>
-<p align="center"><sub>Today's terrain · 2026-12-21 · Morning Mist · seeded by the date, repainted every morning &nbsp;·&nbsp; 「南北山头多墓田，清明祭扫各纷然。」 高翥</sub></p>
+<p align="center"><sub>Today's terrain · 2026-12-22 · Morning Mist · seeded by the date, repainted every morning &nbsp;·&nbsp; 「秋草独寻人去后，寒林空见日斜时。」 刘长卿</sub></p>
 <!-- DAILY:END -->
 
 

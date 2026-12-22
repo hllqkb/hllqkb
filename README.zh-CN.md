@@ -3,10 +3,10 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/terrain-dark.svg">
-    <img src="assets/terrain.svg" width="100%" alt="今日地形 2026-12-21">
+    <img src="assets/terrain.svg" width="100%" alt="今日地形 2026-12-22">
   </picture>
 </p>
-<p align="center"><sub>今日地形 · 2026-12-21 · 晨雾 · 以日期为种子，每天早上重画一次 &nbsp;·&nbsp; 「南北山头多墓田，清明祭扫各纷然。」 高翥</sub></p>
+<p align="center"><sub>今日地形 · 2026-12-22 · 晨雾 · 以日期为种子，每天早上重画一次 &nbsp;·&nbsp; 「秋草独寻人去后，寒林空见日斜时。」 刘长卿</sub></p>
 <!-- DAILY:END -->
 
 
