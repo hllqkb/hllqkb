@@ -100,11 +100,11 @@ Day to day, Claude Code writes most of the code, big changes go to Codex, and Co
 ### Recent posts
 
 <!-- BLOG-POST-LIST:START -->
+- [胆小的别点，这个后室游戏有 15 关，网页点开就能玩。](https://hllqk.cn/article/backrooms-holding-area) <sub>2026.12.23</sub>
 - [自己内部模型不设限，却禁止外人拿Claude训大模型，为什么半个AI圈根本不信Anthropic是为了安全？](https://hllqk.cn/article/claude-pretraining-block) <sub>2026.12.22</sub>
 - [死磕100块预算用AI写代码，折腾完5套方案，我发现了最贵的东西。](https://hllqk.cn/article/codex-plus-student-budget) <sub>2026.12.21</sub>
 - [7个大模型无人值守写3D代码，机器检查全绿，人眼一看全是戏。](https://hllqk.cn/article/gemini-3d-benchmark-84-works) <sub>2026.12.21</sub>
 - [两个人10天，我们用Meshy Agent做出了《冰封平安夜》](https://hllqk.cn/article/frozen-silent-night-devlog) <sub>2026.12.02</sub>
-- [十一月第四周的周记](https://hllqk.cn/article/weekly-2026-11-26) <sub>2026.11.26</sub>
 
 <!-- BLOG-POST-LIST:END -->
 
