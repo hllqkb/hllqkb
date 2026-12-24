@@ -3,10 +3,10 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/terrain-dark.svg">
-    <img src="assets/terrain.svg" width="100%" alt="今日地形 2026-12-23">
+    <img src="assets/terrain.svg" width="100%" alt="今日地形 2026-12-24">
   </picture>
 </p>
-<p align="center"><sub>今日地形 · 2026-12-23 · 青峦 · 以日期为种子，每天早上重画一次 &nbsp;·&nbsp; 「大嫂采芙蓉，溪湖千万重。」 李白</sub></p>
+<p align="center"><sub>今日地形 · 2026-12-24 · 海岛 · 以日期为种子，每天早上重画一次 &nbsp;·&nbsp; 「至今商女，时时犹唱，后庭遗曲。」 王安石</sub></p>
 <!-- DAILY:END -->
 
 

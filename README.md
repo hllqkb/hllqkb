@@ -3,10 +3,10 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/terrain-dark.svg">
-    <img src="assets/terrain.svg" width="100%" alt="Today's terrain 2026-12-23">
+    <img src="assets/terrain.svg" width="100%" alt="Today's terrain 2026-12-24">
   </picture>
 </p>
-<p align="center"><sub>Today's terrain · 2026-12-23 · Green Ridges · seeded by the date, repainted every morning &nbsp;·&nbsp; 「大嫂采芙蓉，溪湖千万重。」 李白</sub></p>
+<p align="center"><sub>Today's terrain · 2026-12-24 · Island · seeded by the date, repainted every morning &nbsp;·&nbsp; 「至今商女，时时犹唱，后庭遗曲。」 王安石</sub></p>
 <!-- DAILY:END -->
 
 
