@@ -101,11 +101,11 @@
 ### 新近文章
 
 <!-- BLOG-POST-LIST:START -->
+- [AI这东西，学得够慢就不用学了](https://hllqk.cn/article/learn-ai-slowly) <sub>2026.12.25</sub>
 - [GPT-Ada再强，也逃不过甲方](https://hllqk.cn/article/gpt-ada-client) <sub>2026.12.24</sub>
 - [ChatGPT会做声音了，我最想重做的是三声狗叫](https://hllqk.cn/article/chatgpt-codex-sound) <sub>2026.12.24</sub>
 - [Anthropic的AI没造反，但得了大厂病](https://hllqk.cn/article/metr-anthropic-agents) <sub>2026.12.24</sub>
 - [胆小的别点，这个后室游戏有 15 关，网页点开就能玩。](https://hllqk.cn/article/backrooms-holding-area) <sub>2026.12.23</sub>
-- [自己内部模型不设限，却禁止外人拿Claude训大模型，为什么半个AI圈根本不信Anthropic是为了安全？](https://hllqk.cn/article/claude-pretraining-block) <sub>2026.12.22</sub>
 
 <!-- BLOG-POST-LIST:END -->
 
