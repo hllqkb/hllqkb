@@ -3,10 +3,10 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/terrain-dark.svg">
-    <img src="assets/terrain.svg" width="100%" alt="Today's terrain 2026-12-25">
+    <img src="assets/terrain.svg" width="100%" alt="Today's terrain 2026-12-26">
   </picture>
 </p>
-<p align="center"><sub>Today's terrain · 2026-12-25 · Island · seeded by the date, repainted every morning &nbsp;·&nbsp; 「酒盏旋将荷叶当。莲舟荡。时时盏里生红浪。」 欧阳修</sub></p>
+<p align="center"><sub>Today's terrain · 2026-12-26 · Island · seeded by the date, repainted every morning &nbsp;·&nbsp; 「长风破浪会有时，直挂云帆济沧海。」 李白</sub></p>
 <!-- DAILY:END -->
 
 
