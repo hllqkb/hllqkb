@@ -3,10 +3,10 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/terrain-dark.svg">
-    <img src="assets/terrain.svg" width="100%" alt="今日地形 2026-12-26">
+    <img src="assets/terrain.svg" width="100%" alt="今日地形 2026-12-27">
   </picture>
 </p>
-<p align="center"><sub>今日地形 · 2026-12-26 · 海岛 · 以日期为种子，每天早上重画一次 &nbsp;·&nbsp; 「长风破浪会有时，直挂云帆济沧海。」 李白</sub></p>
+<p align="center"><sub>今日地形 · 2026-12-27 · 秋原 · 以日期为种子，每天早上重画一次 &nbsp;·&nbsp; 「马穿山径菊初黄，信马悠悠野兴长。」 王禹偁</sub></p>
 <!-- DAILY:END -->
 
 
