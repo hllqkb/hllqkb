@@ -3,10 +3,10 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/terrain-dark.svg">
-    <img src="assets/terrain.svg" width="100%" alt="今日地形 2026-12-27">
+    <img src="assets/terrain.svg" width="100%" alt="今日地形 2026-12-28">
   </picture>
 </p>
-<p align="center"><sub>今日地形 · 2026-12-27 · 秋原 · 以日期为种子，每天早上重画一次 &nbsp;·&nbsp; 「马穿山径菊初黄，信马悠悠野兴长。」 王禹偁</sub></p>
+<p align="center"><sub>今日地形 · 2026-12-28 · 青峦 · 以日期为种子，每天早上重画一次 &nbsp;·&nbsp; 「远岫出山催薄暮，细风吹雨弄轻阴。梨花欲谢恐难禁。」 李清照</sub></p>
 <!-- DAILY:END -->
 
 
