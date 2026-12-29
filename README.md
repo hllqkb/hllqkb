@@ -100,11 +100,11 @@ Day to day, Claude Code writes most of the code, big changes go to Codex, and Co
 ### Recent posts
 
 <!-- BLOG-POST-LIST:START -->
+- [我用今年的热梗，写了份年终总结](https://hllqk.cn/article/meme-year-review-2026) <sub>2026.12.29</sub>
 - [带GPT回2013，百万奖金得等两年](https://hllqk.cn/article/gpt-back-to-2013) <sub>2026.12.28</sub>
 - [说了别删，Claude还是删了](https://hllqk.cn/article/claude-deleted-data) <sub>2026.12.27</sub>
 - [AI这东西，学得够慢就不用学了](https://hllqk.cn/article/learn-ai-slowly) <sub>2026.12.25</sub>
 - [GPT-Ada再强，也逃不过甲方](https://hllqk.cn/article/gpt-ada-client) <sub>2026.12.24</sub>
-- [ChatGPT会做声音了，我最想重做的是三声狗叫](https://hllqk.cn/article/chatgpt-codex-sound) <sub>2026.12.24</sub>
 
 <!-- BLOG-POST-LIST:END -->
 
