@@ -3,10 +3,10 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/terrain-dark.svg">
-    <img src="assets/terrain.svg" width="100%" alt="今日地形 2026-12-28">
+    <img src="assets/terrain.svg" width="100%" alt="今日地形 2026-12-29">
   </picture>
 </p>
-<p align="center"><sub>今日地形 · 2026-12-28 · 青峦 · 以日期为种子，每天早上重画一次 &nbsp;·&nbsp; 「远岫出山催薄暮，细风吹雨弄轻阴。梨花欲谢恐难禁。」 李清照</sub></p>
+<p align="center"><sub>今日地形 · 2026-12-29 · 海岛 · 以日期为种子，每天早上重画一次 &nbsp;·&nbsp; 「九曲黄河万里沙，浪淘风簸自天涯。」 刘禹锡</sub></p>
 <!-- DAILY:END -->
 
 
