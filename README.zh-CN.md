@@ -101,11 +101,11 @@
 ### 新近文章
 
 <!-- BLOG-POST-LIST:START -->
+- [做羊蹄美甲花800，够买五百只真羊蹄](https://hllqk.cn/article/goat-hoof-nails) <sub>2026.12.31</sub>
 - [我用今年的热梗，写了份年终总结](https://hllqk.cn/article/meme-year-review-2026) <sub>2026.12.29</sub>
 - [带GPT回2013，百万奖金得等两年](https://hllqk.cn/article/gpt-back-to-2013) <sub>2026.12.28</sub>
 - [说了别删，Claude还是删了](https://hllqk.cn/article/claude-deleted-data) <sub>2026.12.27</sub>
 - [AI这东西，学得够慢就不用学了](https://hllqk.cn/article/learn-ai-slowly) <sub>2026.12.25</sub>
-- [GPT-Ada再强，也逃不过甲方](https://hllqk.cn/article/gpt-ada-client) <sub>2026.12.24</sub>
 
 <!-- BLOG-POST-LIST:END -->
 
