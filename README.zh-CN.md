@@ -3,10 +3,10 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/terrain-dark.svg">
-    <img src="assets/terrain.svg" width="100%" alt="今日地形 2026-12-30">
+    <img src="assets/terrain.svg" width="100%" alt="今日地形 2026-12-31">
   </picture>
 </p>
-<p align="center"><sub>今日地形 · 2026-12-30 · 青峦 · 以日期为种子，每天早上重画一次 &nbsp;·&nbsp; 「雁行缘石径，鱼贯度飞梁。」 鲍照</sub></p>
+<p align="center"><sub>今日地形 · 2026-12-31 · 秋原 · 以日期为种子，每天早上重画一次 &nbsp;·&nbsp; 「微雨过，小荷翻。榴花开欲然。」 苏轼</sub></p>
 <!-- DAILY:END -->
 
 
