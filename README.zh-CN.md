@@ -3,10 +3,10 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/terrain-dark.svg">
-    <img src="assets/terrain.svg" width="100%" alt="今日地形 2026-12-31">
+    <img src="assets/terrain.svg" width="100%" alt="今日地形 2027-01-01">
   </picture>
 </p>
-<p align="center"><sub>今日地形 · 2026-12-31 · 秋原 · 以日期为种子，每天早上重画一次 &nbsp;·&nbsp; 「微雨过，小荷翻。榴花开欲然。」 苏轼</sub></p>
+<p align="center"><sub>今日地形 · 2027-01-01 · 青峦 · 以日期为种子，每天早上重画一次 &nbsp;·&nbsp; 「提出西方白帝惊，嗷嗷鬼母秋郊哭。」 李贺</sub></p>
 <!-- DAILY:END -->
 
 
