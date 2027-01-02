@@ -3,10 +3,10 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/terrain-dark.svg">
-    <img src="assets/terrain.svg" width="100%" alt="Today's terrain 2027-01-01">
+    <img src="assets/terrain.svg" width="100%" alt="Today's terrain 2027-01-02">
   </picture>
 </p>
-<p align="center"><sub>Today's terrain · 2027-01-01 · Green Ridges · seeded by the date, repainted every morning &nbsp;·&nbsp; 「提出西方白帝惊，嗷嗷鬼母秋郊哭。」 李贺</sub></p>
+<p align="center"><sub>Today's terrain · 2027-01-02 · Green Ridges · seeded by the date, repainted every morning &nbsp;·&nbsp; 「梅子留酸软齿牙，芭蕉分绿与窗纱。」 杨万里</sub></p>
 <!-- DAILY:END -->
 
 

@@ -3,10 +3,10 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/terrain-dark.svg">
-    <img src="assets/terrain.svg" width="100%" alt="今日地形 2027-01-01">
+    <img src="assets/terrain.svg" width="100%" alt="今日地形 2027-01-02">
   </picture>
 </p>
-<p align="center"><sub>今日地形 · 2027-01-01 · 青峦 · 以日期为种子，每天早上重画一次 &nbsp;·&nbsp; 「提出西方白帝惊，嗷嗷鬼母秋郊哭。」 李贺</sub></p>
+<p align="center"><sub>今日地形 · 2027-01-02 · 青峦 · 以日期为种子，每天早上重画一次 &nbsp;·&nbsp; 「梅子留酸软齿牙，芭蕉分绿与窗纱。」 杨万里</sub></p>
 <!-- DAILY:END -->
 
 
